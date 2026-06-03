@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equação 2º Grau</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button> 
+
+    <h1>Calculadora de Equação 2º Grau</h1>
+
+        <label for="a">Coeficiente a:</label>
+        <input type="text" inputmode="numeric" id="a" placeholder="Qual o valor de a?">
+        <br><br>
+        <label for="b">Coeficiente b:</label>
+        <input type="text" inputmode="numeric" id="b" placeholder="Qual o valor de b?">
+        <br><br>
+        <label for="c">Coeficiente c:</label>
+        <input type="text" inputmode="numeric" id="c" placeholder="Qual o valor de c?">
+        <br><br>
+
+        <button onclick="resolverEquacao()">Resolver</button>
+        <button onclick="limpar()">Limpar 🔄 </button>
+    
+    <div class="container-resultado">
+    <h2 id="resultado"></h2>
+    </div>    
+       
+    <script src="script.js"></script>
+</body>
+</html>
