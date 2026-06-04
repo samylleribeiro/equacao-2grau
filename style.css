@@ -94,11 +94,11 @@ button:active {
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);   /* Diminui a sombra para parecer que ele afundou */
 }
 
-button:last-of-type {
+.btn-limpar {
     background-color: #78909c; /* Cinza azulado para o botão de limpar */
 }
-button:last-of-type:hover {
-    background-color: #607d8b; /* Escurece o cinza azulado no hover */
+.btn-limpar:hover {
+    background-color: #607d8b; 
 }
 
 /* ===== BOTÃO NOTURNO FLUTUANTE ===== */
@@ -141,11 +141,11 @@ body.dark-mode button:hover {
     background-color: #3a3a3a;
 }
 
-body.dark-mode button:last-of-type {
-    background-color: #37474f;     /* Botão de limpar em um tom escuro condizente */
+body.dark-mode .btn-limpar {
+    background-color: #37474f; /* Botão de limpar escuro no modo noturno */
 }
 
-body.dark-mode button:last-of-type:hover {
+body.dark-mode .btn-limpar:hover {
     background-color: #455a64;
 }
 body.dark-mode .container-resultado {
