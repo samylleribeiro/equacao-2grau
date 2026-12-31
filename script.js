@@ -5,6 +5,8 @@ if (resultadoEquacao2Salvo) {
     document.getElementById("resultado").innerHTML = resultadoEquacao2Salvo;
     // Garante que a caixinha branca aparece se houver histórico salvo
     document.querySelector('.container-resultado').style.display = 'block';
+    // mostra o botão de limpar
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 let modoSalvo = localStorage.getItem("modoEscuro");
 if (modoSalvo === "ativado") {
@@ -43,6 +45,8 @@ function resolverEquacao() {
         
         // A caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+         // mostra o botão de limpar
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         // Foca o cursor no primeiro campo para facilitar a correção
         document.getElementById('a').focus(); 
         return; // Para o código aqui se houver erro
@@ -70,6 +74,8 @@ function resolverEquacao() {
         
         // A caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
+         // mostra o botão de limpar
+        document.querySelector('.btn-limpar').style.display = 'inline-block';
         // Foca o cursor no primeiro campo para facilitar a correção
         document.getElementById('a').focus();
         return;
@@ -100,6 +106,8 @@ function resolverEquacao() {
 
     // Caixinha branca aparece para mostrar o resultado de sucesso
     document.querySelector('.container-resultado').style.display = 'block';
+     // mostra o botão de limpar
+    document.querySelector('.btn-limpar').style.display = 'inline-block';
 }
 
 // Função de limpar campos
@@ -115,6 +123,7 @@ function limpar() {
    localStorage.removeItem("ultimaResultadoEquacao2");
    document.getElementById('a').focus();
    document.querySelector('.container-resultado').style.display = 'none'; // Esconde caixinha branca
+   document.querySelector('.btn-limpar').style.display = 'none';         // mostra o botão de limpar
 }
 
 // Função de modo noturno

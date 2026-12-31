@@ -12,6 +12,7 @@ body.com-transicao {
 h1 {
     color: #1565c0; 
     margin-bottom: 30px;
+    margin: 40px;
 }
 
 /* ===== ENTRADAS (INPUTS E LABELS) ===== */
@@ -82,6 +83,7 @@ button {
     cursor: pointer;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     transition: transform 0.2s, background-color 0.3s;
+    width: 150px;
 }
 
 button:hover {
@@ -96,6 +98,7 @@ button:active {
 
 .btn-limpar {
     background-color: #78909c; /* Cinza azulado para o botão de limpar */
+    margin: 40px;
 }
 .btn-limpar:hover {
     background-color: #607d8b; 
